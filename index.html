@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Rocky IV – czy Ivan Drago wygra walkę?</title>
+</head>
+<body>
+    <label for="pole">Wpisania siły ciosu:</label>
+    <input type="text" id="pole">
+    
+    <input type="submit" onclick="liczba()">
+    <div id="odp"></div>
+
+    <script>
+        function liczba()
+        {
+            let liczba=document.getElementById("pole").value.trim();
+
+            let sila=Number(liczba);
+
+            if(liczba==="") document.getElementById("odp").innerHTML="Podaj wartość – bez tego nie ma walki.";
+
+            else if(isNaN(liczba)) document.getElementById("odp").innerHTML="nie jest liczbą";
+
+            else if(liczba<30) document.getElementById("odp").innerHTML="Za słaby cios – Rocky nawet tego nie poczuł.";
+
+            else if(liczba>=30 && liczba <=69) document.getElementById("odp").innerHTML="Walka wyrównana – Drago nadal groźny";
+
+            else if(liczba >=70 && liczba<=99) document.getElementById("odp").innerHTML="Mocny cios – Drago ma przewagę.";
+            
+            else if(liczba >=100) document.getElementById("odp").innerHTML="IF HE DIES, HE DIES – Drago wygrywa walkę.";
+
+            
+        }
+
+    </script>
+</body>
+</html>
